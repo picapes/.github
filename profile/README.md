@@ -7,3 +7,4 @@
 ## Team
 
 - [@xsyanic](https://github.com/xsyanic) (Creator and lead developer)
+- [@akxsh9](https://github.com/akxsh9) (Ported Cape Provider X to [1.8.9 & 1.21.4](https://github.com/akxsh9/cape-provider-x-legacy))
