@@ -12,5 +12,5 @@
 
 **Staff**
 - [@aasthasahuuu](https://github.com/aasthasahuuu) (Managing cape submissions & uploading submitted capes) 
-- [@itsARCn](https://github.com/itsARCn) (Senior Staff and Cape Reviewer)
+- [@itsARCn](https://github.com/itsARCn) (Senior Staff and Cape Reviewer) 
 - [@FurrySensei](https://github.com/morwanigamer66-ux) (Trial Staff)
