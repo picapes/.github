@@ -14,3 +14,4 @@
 - [@aasthasahuuu](https://github.com/aasthasahuuu) (Managing cape submissions & uploading submitted capes) 
 - [@itsARCn](https://github.com/itsARCn) (Senior Staff and Cape Reviewer)
 - [@FurrySensei](https://github.com/morwanigamer66-ux) (Trial Staff)
+- [@arkyyf](https://github.com/affer-dev) (senior staff)
